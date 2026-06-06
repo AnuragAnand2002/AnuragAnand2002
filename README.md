@@ -13,9 +13,12 @@
 
 BCA graduate with 1 year of freelance web development experience. Skilled in building responsive and scalable web applications using modern frontend and backend technologies.
 
-- 🌱 Currently learning advanced web development concepts
-- 💻 Passionate about Full Stack Development
-- 🚀 Open to Junior Web Developer opportunities
+* 🌱 Currently learning Python, Next.js, and advanced web development concepts
+* 💻 Passionate about Full Stack Development
+* 🐍 Exploring Python for automation and backend development
+* 🚀 Open to Junior Web Developer opportunities
+* ⚡ Love building real-world applications
+s
 - ⚡ Love building real-world applications
 
 ---
@@ -102,10 +105,12 @@ Aryabhatta Knowledge University, Patna, Bihar
 
 ## 🌱 Currently Learning
 
-- Next.js
-- Advanced React
-- System Design
-- Cloud Deployment
+* Python
+* Next.js
+* Advanced React
+* System Design
+* Cloud Deployment
+
 
 ---
 
